@@ -1,0 +1,1 @@
+CREATE TABLE daily_quota(day TEXT PRIMARY KEY, used INTEGER NOT NULL CHECK(used>=0 AND used<=9000));
