@@ -1,0 +1,3 @@
+# AI Image Generator
+
+V0.3 Cloudflare source migration. `original/worker-v0.3.js` is the deployed source snapshot. `src/worker.js` adds GitHub Pages CORS support and renames the UI. `docs/index.html` is the static frontend. `schema.sql` contains the quota schema. Set the existing D1 database name and ID in Wrangler locally before deployment. Never commit API tokens. Keep Workers Free; 9,000 estimated Neurons per UTC day is a site limit, not an account billing cap. Existing worker must be updated before Pages can generate images. Enable Pages from main /docs. Mask editing is local only; AI inpainting is not implemented. Public endpoint is not authenticated; CORS is not authentication.
