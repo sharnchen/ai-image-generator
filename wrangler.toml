@@ -1,0 +1,9 @@
+name = "ai-image-studio-v1"
+main = "src/worker.js"
+compatibility_date = "2026-12-03"
+[ai]
+binding = "AI"
+[[d1_databases]]
+binding = "QUOTA"
+database_name = "ai-image-quota"
+database_id = "REPLACE_WITH_EXISTING_D1_ID"
